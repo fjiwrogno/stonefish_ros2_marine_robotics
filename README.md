@@ -1,3 +1,5 @@
+
+
 # StoneFish ROS 2 Marine Robotics Simulator
 
 ![image](https://github.com/user-attachments/assets/5654ddf9-6532-4610-aca9-8ed265ed5d94)
@@ -50,7 +52,7 @@ local_SITL_Models="/home/markus//underwater/stonefish_ros2_marine_robotics/SITL_
 
 git clone https://github.com/markusbuchholz/stonefish_ros2_marine_robotics.git
 
-cd /stonefish_ros2_marine_robotics/docker
+cd stonefish_ros2_marine_robotics/docker
 
 sudo ./build.sh
 ```
@@ -286,11 +288,3 @@ python3 ros2_pwm_topic_recorder.py
 - [Pymavlink](https://www.ardusub.com/developers/pymavlink.html)
 - [Stonefish_bluerov2](https://github.com/bvibhav/stonefish_bluerov2)
 - [StoneFish paper](https://ieeexplore.ieee.org/document/8867434)
-
-
-
-
-
-
-
-
